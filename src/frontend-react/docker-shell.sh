@@ -1,4 +1,6 @@
 #!/bin/bash
+# Prevent Git Bash from converting paths
+export MSYS_NO_PATHCONV=1
 
 set -e
 
