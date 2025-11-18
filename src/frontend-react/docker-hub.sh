@@ -8,7 +8,7 @@ export IMAGE_NAME="cheese-app-frontend-react"
 export BASE_DIR=$(pwd)
 
 # Default values
-DOCKER_USERNAME="dlops"
+DOCKER_USERNAME="mjassmus"
 
 
 echo "Docker Username: $DOCKER_USERNAME"

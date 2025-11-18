@@ -1,4 +1,6 @@
 #!/bin/bash
+# Prevent Git Bash from converting paths
+export MSYS_NO_PATHCONV=1
 
 # Exit immediately if a command exits with a non-zero status
 set -e
@@ -8,7 +10,7 @@ export IMAGE_NAME="cheese-app-api-service"
 export BASE_DIR=$(pwd)
 
 # Default values
-DOCKER_USERNAME="dlops"
+DOCKER_USERNAME="mjassmus"
 
 
 echo "Docker Username: $DOCKER_USERNAME"

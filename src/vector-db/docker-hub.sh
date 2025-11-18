@@ -8,7 +8,7 @@ export IMAGE_NAME="cheese-app-vector-db-cli"
 export BASE_DIR=$(pwd)
 
 # Default values
-DOCKER_USERNAME="dlops"
+DOCKER_USERNAME="mjassmus"
 
 
 echo "Docker Username: $DOCKER_USERNAME"
